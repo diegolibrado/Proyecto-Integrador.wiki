@@ -1,3 +1,1 @@
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/d01b6a59-626a-485f-ac00-63a209653ad3" alt="Banner Proyecto" width="100%">
-</p>
+![banner](<img width="1827" height="1406" alt="logo" src="https://github.com/user-attachments/assets/2ccb2ae5-5c3e-4489-98c7-1a3f93b3de30" />)
