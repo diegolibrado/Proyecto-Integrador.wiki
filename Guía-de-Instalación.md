@@ -32,5 +32,5 @@ Para garantizar que las versiones de los programas sean compatibles, asegúrate 
     *   En Eclipse, ve a File -> Open Projects from File System -> Directory -> Buscamos el proyecto donde lo hayamos descargado.
 3.  **Configurar el Build Path**:
     *   Hacemos clic derecho en el proyecto -> 'Properties' -> 'Java Build Path'.
-    *   En la pestaña 'Libraries', asegúrate de que el conector de MySQL esté añadido. Si no aparece, debemos arrastrar el archivo .jar a la carpeta, darle clic derecho y seleccionar build path, y estara listo.
+    *   En la pestaña 'Libraries', asegúrate de que el conector de MySQL esté añadido. Si no aparece, debemos arrastrar el archivo .jar a la carpeta, darle clic derecho, seleccionar build path, y estara listo.
 4.  **Conexión**: Revisa la clase 'Modelo' (en el paquete modelo) y ajusta tu 'usuario' y 'contraseña' de MySQL si son distintos a los originales.
