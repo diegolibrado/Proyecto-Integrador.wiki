@@ -12,5 +12,6 @@ El código de la aplicación sigue una estructura basada en el modelo MVC, separ
 ![Trello](https://img.shields.io/badge/Organizador_de_Tareas-Trello-5FAECF?logo=trello&logoColor=white)
 ![Visual Paradigm](https://img.shields.io/badge/Esquemas_UML-Visual_Paradigm-CF6363?logo=visualparadigm&logoColor=white)
 
-# Guía de Instalación
-[Guía de instalación](https://github.com/diegolibrado/Proyecto-Integrador/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n)
+# Otras paginas de interes
+[Guía de Instalación](https://github.com/diegolibrado/Proyecto-Integrador/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n)
+[Manual de Usuaio](https://github.com/diegolibrado/Proyecto-Integrador/wiki/Manual-de-Usuario)
