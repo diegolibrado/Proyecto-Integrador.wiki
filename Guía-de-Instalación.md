@@ -21,7 +21,7 @@ Para garantizar que las versiones de los programas sean compatibles, asegúrate 
 
 >_CREATE DATABASE Payo-Vallecano;_
         
-3.  **Importar Tablas**: Con el archivo `Base de Datos (script)` en la carpeta `Bases de Datos` del repositorio, lo ejecutamos en MySQL y tendremos las tablas ya en nuestro ordenador.
+3.  **Importar Tablas**: Con el archivo 'Base de Datos (script)' en la carpeta 'Bases de Datos' del repositorio, lo ejecutamos en MySQL y tendremos las tablas ya en nuestro ordenador.
 
 ---
 
