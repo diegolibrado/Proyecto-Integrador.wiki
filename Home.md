@@ -14,4 +14,5 @@ El código de la aplicación sigue una estructura basada en el modelo MVC, separ
 
 # Otras paginas de interes
 [Guía de Instalación](https://github.com/diegolibrado/Proyecto-Integrador/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n)
-[Manual de Usuaio](https://github.com/diegolibrado/Proyecto-Integrador/wiki/Manual-de-Usuario)
+
+[Manual de Usuario](https://github.com/diegolibrado/Proyecto-Integrador/wiki/Manual-de-Usuario)
