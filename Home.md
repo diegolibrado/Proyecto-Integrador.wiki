@@ -13,4 +13,4 @@ El código de la aplicación sigue una estructura basada en el modelo MVC, separ
 ![Visual Paradigm](https://img.shields.io/badge/Esquemas_UML-Visual_Paradigm-CF6363?logo=visualparadigm&logoColor=white)
 
 # Guía de Instalación
-[Guía de instalación](url)
+[Guía de instalación](https://github.com/diegolibrado/Proyecto-Integrador/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n)
