@@ -9,3 +9,6 @@ El código de la aplicación sigue una estructura basada en el modelo MVC, separ
 ![Eclipse](https://img.shields.io/badge/IDE-Eclipse-2C2255?logo=eclipseide&logoColor=white)
 ![GitHub](https://img.shields.io/badge/Control_de_Versiones-GitHub-292626?logo=github&logoColor=white)
 ![Trello](https://img.shields.io/badge/Organizador_de_Tareas-Trello-5FAECF?logo=trello&logoColor=white)
+![Visual Paradigm](https://img.shields.io/badge/Esquemas_UML-Visual_Paradigm-CF6363?logo=visualparadigm&logoColor=white)
+
+# Guía de Instalación
