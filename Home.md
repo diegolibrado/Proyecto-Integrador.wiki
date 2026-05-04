@@ -2,6 +2,7 @@
 
 # Descripción
 Esta aplicación es un sistema de gestión de datos para un estudio de moda de superhéroes, es una aplicación basada en roles, Maestro, Oficial y Aprendiz, los cuales tienen diferentes permisos. La aplicación permite la gestión de citas, talleres, clientes y trajes.
+
 El código de la aplicación sigue una estructura basada en el modelo MVC, separando la lógica de la gestión de datos y de la interfaz grafica con la que interactúa el usuario.
 
 # Tecnologías usadas
@@ -12,3 +13,4 @@ El código de la aplicación sigue una estructura basada en el modelo MVC, separ
 ![Visual Paradigm](https://img.shields.io/badge/Esquemas_UML-Visual_Paradigm-CF6363?logo=visualparadigm&logoColor=white)
 
 # Guía de Instalación
+[Guía de instalación](url)
