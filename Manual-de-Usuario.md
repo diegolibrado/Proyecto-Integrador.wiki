@@ -24,7 +24,7 @@ Para acceder al sistema, debes identificarte con tus credenciales asignadas.
 
 Dependiendo de tu rol, tendrás acceso a diferentes secciones.
 
-### Gestión de Citas 📆 
+## Gestión de Citas 📆 
 Es el panel central donde se visualizan los trabajos programados.
 
 *   **Visualización:** Lista de citas con fecha, hora, cliente, taller y responsable.
